@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Review Lab | Operational risk</title>
+<link rel="stylesheet" href="style.css">
+<header><nav><strong><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#9ee6e2"/><path d="M5 21 12 14 17 18 26 8M19 8H26V15" fill="none" stroke="#112b43" stroke-width="2.6"/></svg>Review Lab</strong><span>Operational risk</span><a href="https://github.com/JustinRLew/predictive-operational-risk">Source code</a></nav></header>
+<main>
+<div class="line hero"><div><small>SYNTHETIC BACKTEST / 100 CONTROLS</small><h1>Control review priorities</h1></div>
+<button id="export">Export monthly queue ↓</button></div>
+<div id="tabs"><button id="test">2025 backtest</button><button id="queue">January 2026 queue</button><button id="monitor">Model monitoring</button></div>
+<p id="error" role="alert"></p>
+<section id="capacity" class="line">
+<div><label for="k">Monthly review capacity</label><h2 id="budget"></h2></div>
+<input id="k" type="range" min="5" max="50" step="1" value="20">
+<button id="reset">Reset to 20</button>
+</section>
+<div id="backtest">
+<div id="stats"></div>
+<section>
+<div class="line"><h2>Failures identified at equal capacity</h2><span class="chip">12 months · held out</span></div>
+<p id="comparison"></p>
+<div id="bars"></div>
+<div id="insight"></div>
+</section>
+<section>
+<div class="line"><h2>Inspect individual decisions</h2>
+<select aria-label="Outcome filter" id="subset">
+<option>Model only</option><option>Rule only</option><option>Missed by both</option><option>Model false alarms</option></select>
+</div><p id="count"></p><div class="scroll" id="examples"></div>
+</section>
+</div>
+<div id="forecast" hidden>
+<p class="notice" id="forecastNote"></p>
+<div class="grid">
+<section><div class="line"><h2>Review queue</h2><span id="chosen" class="chip"></span></div>
+<div id="ranked"></div></section>
+<section><div id="why"></div><div id="drivers"></div><p id="basis"></p></section>
+</div>
+</div>
+<div id="health" hidden>
+<section><h2>Holdout quality</h2><p>2025 observations pooled across controls and months. The rule produces points, so it has no probability loss.</p><div class="scroll" id="quality"></div></section>
+<div class="grid">
+<section><h2>Feature drift</h2><p>Q4 2025 forecast inputs versus development. A shift of at least 0.5 standard deviations flags a feature.</p><div id="drift"></div></section>
+<section><h2>Calibration</h2><p id="calText"></p><div class="scroll" id="cal"></div></section>
+</div>
+</div>
+<footer>Fictional control history. A selected failure counts as identified, not prevented. Model estimates do not establish control effectiveness.</footer>
+</main>
+<script src="dashboard.js" defer></script>
+</html>
