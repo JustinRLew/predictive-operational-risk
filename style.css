@@ -38,6 +38,6 @@ th{background:#f1f5f8;position:sticky;top:0;color:#405c74}
 #drift .line{border-top:1px solid #e1e9ef;padding:12px 0}
 #why h2{font-size:23px}#error{color:#a33521}
 [hidden]{display:none!important}
-@media(max-width:800px){.grid{grid-template-columns:1fr;gap:0}#stats{grid-template-columns:1fr 1fr;gap:9px;margin-bottom:14px}#stats>div{margin:0;padding:12px}#stats strong{font-size:22px}
+@media(max-width:800px){.grid{grid-template-columns:minmax(0,1fr);gap:0}section,.scroll,.grid>*,.line>*,.entry>*,.trackTitle>*{min-width:0;max-width:100%}#stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-bottom:14px}#stats>div{margin:0;padding:12px}#stats strong{font-size:22px}
 nav span{display:none}#tabs{gap:12px}#tabs button{font-size:13px}section,#capacity{padding:15px}
 #k{min-width:180px;order:3;flex-basis:100%}.bar{grid-template-columns:1fr auto;gap:6px}.bar .track{grid-area:2/1/3/3}.hero{margin-top:18px}#ranked{max-height:230px}.entry{font-size:13px}.entry span{font-size:12px}}
