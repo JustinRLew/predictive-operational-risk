@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env*
+site/
+output/
+mlruns/
+*.db
+*.sqlite*
+*.csv
+*.json
