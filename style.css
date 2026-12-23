@@ -1,0 +1,43 @@
+*{box-sizing:border-box}body{margin:0;color:#122b43;background:#f3f6f9;font:15px/1.48 system-ui,sans-serif}
+header{color:white;background:#112941}nav,main{width:min(1150px,94%);margin:auto}
+nav,nav strong,.line,#tabs,.bar,.entry,.trackTitle{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav{min-height:66px;gap:18px;padding:10px 0}nav strong{font-size:21px;letter-spacing:-.04em}
+nav span{border-left:1px solid #587389;color:#cee3f1;padding-left:18px}
+nav a{color:white;text-decoration:none;margin-left:auto;font-size:14px}
+.line,.entry,.trackTitle{justify-content:space-between}
+.hero{margin:28px 0 17px}small{font-size:12px;font-weight:700;letter-spacing:.1em;color:#116761}
+p,h1,h2,h3{margin:0}h1{font-size:clamp(27px,3vw,39px);letter-spacing:-.045em}
+h2{font-size:20px;letter-spacing:-.025em}p,footer{color:#51657a;margin:6px 0}h3{font-size:16px}
+button,select{font:inherit;font-weight:600;padding:9px 14px;border-radius:9px;border:1px solid #cbd7e2;color:inherit;cursor:pointer;background:white;max-width:100%}
+button:hover{background:#edf5ff}#export{background:#174980;color:white;border-color:#174980}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #5ba1f0;outline-offset:2px}
+#tabs{gap:24px;border-bottom:1px solid #cfd9e2;margin-bottom:18px}
+#tabs button{padding:10px 0;border:0;border-bottom:3px solid transparent;background:none;color:#53697e;border-radius:0}
+#tabs [aria-pressed=true]{color:#134a8a;border-color:#195eb1}
+section,#stats>div{background:white;border:1px solid #dae3ee;border-radius:14px;padding:21px 24px;margin-bottom:17px;box-shadow:0 3px 5px #10245304}
+#capacity{padding:15px 24px}label{font-size:14px;color:#55667c}#k{flex:1;min-width:135px;max-width:610px;accent-color:#175ca5;cursor:pointer}
+#stats,.grid{display:grid;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr))}
+#stats>div{color:#4c6379;font-size:14px;padding:15px 21px}#stats strong{display:block;font-size:28px;color:#122b43}
+#stats>div:nth-child(2) strong{color:#007266}#stats>div:nth-child(3) strong{color:#a8491d}
+.chip{color:#284f86;background:#eaf2ff;border-radius:18px;font-size:13px;padding:5px 11px;font-weight:600}
+.bar{display:grid;grid-template-columns:165px 1fr 115px;gap:16px;margin:18px 0}
+.bar b{text-align:right}.track{background:#eef2f6;height:14px;border-radius:5px;overflow:hidden}
+.track div{height:100%;background:#526885;border-radius:5px}
+.track .logistic,.track .positive{background:#087e75}.track .xgboost{background:#5470d5}.track .negative{background:#ca6932}
+#insight,.notice{background:#e8f6f3;color:#165b58;padding:14px 17px;border-radius:10px;margin:14px 0 0}
+.notice{margin:0 0 15px}.grid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:start}
+.scroll{overflow:auto;max-height:330px;margin-top:14px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14px}
+td,th{padding:11px 13px;border-bottom:1px solid #e3eaf0;text-align:left;white-space:nowrap}
+th{background:#f1f5f8;position:sticky;top:0;color:#405c74}
+#ranked{max-height:570px;margin-top:13px;overflow:auto}
+.entry{width:100%;padding:13px 10px;text-align:left;border:none;border-top:1px solid #dce5ed;border-radius:0;gap:5px}
+.entry span{font-weight:450;font-size:14px;flex:1;padding-left:6px}
+.entry[aria-pressed=true]{background:#e6f5f1;box-shadow:inset 4px 0 #088577}
+.trackTitle{margin:13px 0 5px;font-size:14px}.positive{color:#076c67}.negative{color:#aa501f}
+#basis,#calText,footer{font-size:14px;margin:16px 0 25px}
+#drift .line{border-top:1px solid #e1e9ef;padding:12px 0}
+#why h2{font-size:23px}#error{color:#a33521}
+[hidden]{display:none!important}
+@media(max-width:800px){.grid{grid-template-columns:1fr;gap:0}#stats{grid-template-columns:1fr 1fr;gap:9px;margin-bottom:14px}#stats>div{margin:0;padding:12px}#stats strong{font-size:22px}
+nav span{display:none}#tabs{gap:12px}#tabs button{font-size:13px}section,#capacity{padding:15px}
+#k{min-width:180px;order:3;flex-basis:100%}.bar{grid-template-columns:1fr auto;gap:6px}.bar .track{grid-area:2/1/3/3}.hero{margin-top:18px}#ranked{max-height:230px}.entry{font-size:13px}.entry span{font-size:12px}}
